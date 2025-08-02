@@ -15,7 +15,7 @@ learning_rate: 0.0005 #3e-4s
 
 num_layers: 6
 input_encoding_size: 512
-rnn_size: 2048 #2048 # 2048 mengya: change 2048 into 512
+rnn_size: 2048 #2048
 
 fc_feat_size: 512
 att_feat_size: 512
@@ -24,7 +24,7 @@ att_feat_size: 512
 N_enc: 6
 N_dec: 6
 d_model: 512
-d_ff: 2048 #2048 # 2048 mengya: change 2048 into 512
+d_ff: 2048
 num_att_heads: 8
 dropout: 0.1
 
