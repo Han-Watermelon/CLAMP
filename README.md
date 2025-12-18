@@ -1,4 +1,4 @@
-# CLASP: Bridging Visual Perception and Clinical Language via Prototype-Grounded Assembly for Surgical Video Captioning
+# CLASP:Prototype-to-Semantic Memory Retrieval Guided Clinical Context-aware Representation Learning for Interpretable Surgical Report Generation
 
 
 
