@@ -1,4 +1,4 @@
-# PROBE: Bridging Visual Perception and Clinical Language via Prototype-Grounded Assembly for Surgical Video Captioning
+# CLASP: Bridging Visual Perception and Clinical Language via Prototype-Grounded Assembly for Surgical Video Captioning
 
 
 
@@ -26,7 +26,7 @@ Please run
 ```
 $ python scripts/prototype_memory/protoRet_Img.py
 ```
-### Step3 | Cross-modal Bridge
+### Step3 | Memory-based Representation Project
 Our code is build on [ImageCaptioning](https://github.com/ruotianluo/ImageCaptioning.pytorch) and [SwinMLP_TanCAP](https://github.com/XuMengyaAmy/SwinMLP_TranCAP). 
 Our training config files can be found in configs folder.
 
