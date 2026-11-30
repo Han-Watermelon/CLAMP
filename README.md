@@ -1,5 +1,6 @@
-# CLASP:Prototype-to-Semantic Memory Retrieval Guided Clinical Context-aware Representation Learning for Interpretable Surgical Report Generation
+# CLAMP:Context-Predictive Representation Learning with Prototype-to-Semantic Memory Retrieval for Terminology-Constrained Surgical Report Generation
 
+Have been accepted by Medical Image Analysis.
 
 
 ## Dataset
@@ -15,24 +16,6 @@ It is worth highlighting that we use the cleaned DAISI Dataset from the followin
 #### Data and Environment preprocess
 Please follow [SwinMLP_TanCAP/README.md](https://github.com/XuMengyaAmy/SwinMLP_TranCAP/blob/main/README.md)
 
-
-## Training
-
-### Step1 | Domain-aligned Perception Self-Supervised Encoder
-- Train the [I-JEPA model](https://github.com/facebookresearch/ijepa) using own dataset and save the checkpoint.
-- Based the [pre-training parameter](https://dl.fbaipublicfiles.com/ijepa/IN22K-vit.g.16-600e.pth.tar)
-### Step2 | Prototype-grounded Retrieval
-Please run
-```
-$ python scripts/prototype_memory/protoRet_Img.py
-```
-### Step3 | Memory-based Representation Project
-Our code is build on [ImageCaptioning](https://github.com/ruotianluo/ImageCaptioning.pytorch) and [SwinMLP_TanCAP](https://github.com/XuMengyaAmy/SwinMLP_TranCAP). 
-Our training config files can be found in configs folder.
-
-```
-$ python tools/train_vision_transformer_PROBE.py --cfg configs/miccai18/transformer/PROBE_attsize1280_dff2048_ret.yml --id miccai18_PROBE --data_in_memory --data_in_retrieval
-```
 
 ## Acknowledge
 - [I-JEPA model](https://github.com/facebookresearch/ijepa) gives a domain-specific visual representation.
