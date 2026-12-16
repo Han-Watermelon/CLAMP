@@ -1,7 +1,6 @@
 # CLAMP:Context-Predictive Representation Learning with Prototype-to-Semantic Memory Retrieval for Terminology-Constrained Surgical Report Generation
 
-Have been accepted by Medical Image Analysis.
-
+The work have been accepted by Medical Image Analysis.(https://www.sciencedirect.com/science/article/abs/pii/S1361841526004858)
 
 ## Dataset
 #### EndoVis 2018
